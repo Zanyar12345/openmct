@@ -17,7 +17,7 @@ Building and running Open MCT in your local dev environment is very easy. Be sur
 1. Clone the source code:
 
 ```sh
-git clone https://github.com/nasa/openmct.git
+git clone https://github.com/Zanyar12345/openmct.git
 ```
 
 2. (Optional) Install the correct node version using [nvm](https://github.com/nvm-sh/nvm):
